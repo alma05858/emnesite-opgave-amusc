@@ -1,0 +1,32 @@
+.landingpage_albums {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.genres_page {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.radio_page {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+@media (width > 700px) {
+  .landingpage_albums {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  }
+  .genres_page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .radio_page {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
